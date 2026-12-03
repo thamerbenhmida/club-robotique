@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robots & Ateliers - RoboTech ISET</title>
+  <link rel="stylesheet" href="style_v2.css">
+</head>
+<body>
+  <main>
+    <section>
+      <h1>Nos Robots & Ateliers Hebdomadaires</h1>
+
+      <div>
+        <div>
+          <label for="search-robots">Rechercher un robot</label>
+          <input type="text" id="search-robots" placeholder="Rechercher un robot (ex: Sumo, Bras, ESP32)..." aria-label="Rechercher un robot" oninput="recherche()">
+        </div>
+        <br><br>
+        <div>
+          <label for="filter-category">Filtrer par catégorie</label>
+          <select id="filter-category" aria-label="Filtrer par catégorie">
+            <option value="all">Toutes les catégories</option>
+            <option value="competition">Compétition</option>
+            <option value="atelier">Atelier Formation</option>
+            <option value="recherche">Projet R&D</option>
+          </select>
+        </div>
+      </div>
+      <br><br>
+      <div>
+          <div data-category="competition">
+          <article>
+            <img src="Robot_suiveur.webp" alt="Robot suiveur de ligne haute vitesse">
+            <div><span>Compétition</span></div>
+            <h3>FlashLine V3</h3>
+            <p>Robot suiveur de ligne équipé d'une barrette de 8 capteurs infrarouges et moteurs brushless.</p>
+          </article>
+        </div>
+        <br><br>
+        <div data-category="competition">
+          <article>
+            <img src="Robot_Mini_Sumo.webp" alt="Robot Mini Sumo autonome">
+            <div><span>Compétition</span></div>
+            <h3>Titan Sumo 500g</h3>
+            <p>Châssis en acier basse garde au sol avec détection d'adversaire par capteurs ToF laser.</p>
+          </article>
+        </div>
+        <br><br>
+        <div data-category="recherche">
+          <article>
+            <img src="Bras_robotique.webp" alt="Bras robotique 6 axes imprimé en 3D">
+            <div><span>Projet R&D</span></div>
+            <h3>Bras Manipulateur 6-DOF</h3>
+            <p>Bras articulé commandé par cinématique inverse pour le tri automatique de pièces.</p>
+          </article>
+        </div>
+        <br>
+        <br>
+        <div data-category="atelier">
+          <article>
+            <img src="microcontroleur.webp" alt="Carte microcontrôleur ESP32 et capteurs">
+            <div><span>Atelier Formation</span></div>
+            <h3>Initiation ESP32 & IoT</h3>
+            <p>Atelier pratique chaque mercredi : pilotage d'un rover via Wi-Fi et serveur web embarqué.</p>
+          </article>
+        </div>
+        <br>
+        <br>
+        <div data-category="competition">
+          <article>
+            <img src="Robot_Firefighter.webp" alt="Robot pompier autonome pour compétition">
+            <div><span>Compétition</span></div>
+            <h3>PyroGuard X</h3>
+            <p>Robot autonome conçu pour détecter et éteindre des foyers d'incendie simulés en un temps record.</p>
+          </article>
+        </div>
+
+        <div data-category="atelier">
+          <article>
+            <br>
+            <br>
+            <img src="Atelier_Imression_3D.webp" alt="Atelier conception et impression 3D">
+            <div><span>Atelier Formation</span></div>
+            <h3>Conception & Impression 3D</h3>
+            <p>Apprenez à modéliser des pièces mécaniques sur SolidWorks et à les fabriquer en PLA/ABS.</p>
+          </article>
+        </div>
+        <br>
+        <br>
+        <div data-category="projet-rd"> 
+          <article>
+            <img src="Drone_Autonomous.webp" alt="Drone quadricoptère autonome vision par ordinateur">
+            <div><span>Projet R&D</span></div>
+            <h3>AeroVision Drone</h3>
+            <p>Quadricoptère intelligent capable de cartographier une zone et de suivre des cibles par IA embarquée.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <script src="control.js"></script>
+</body>
+</html>
